@@ -1,0 +1,80 @@
+{
+
+    "#road_button_ns": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/1100.png"
+            }
+        }
+    },
+    "#road_button_we": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/0011.png"
+            }
+        }
+    },
+    "#road_button_nswe": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/1111.png"
+            }
+        }
+    },
+    "#road_button_nsw": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/1110.png"
+            }
+        }
+    },
+    "#road_button_nse": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/1101.png"
+            }
+        }
+    },
+    "#road_button_swe": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/0111.png"
+            }
+        }
+    },
+    "#road_button_nwe": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/1011.png"
+            }
+        }
+    },
+    "#road_button_nw": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/1010.png"
+            }
+        }
+    },
+    "#road_button_ne": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/1001.png"
+            }
+        }
+    },
+    "#road_button_sw": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/0110.png"
+            }
+        }
+    },
+    "#road_button_se": {
+        "images": {
+            "normal_image": {
+                "path" : "assets/roads/0101.png"
+            }
+        }
+    }
+}
